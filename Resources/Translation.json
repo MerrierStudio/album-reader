@@ -1,0 +1,37 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "blocks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "ok",
+              "partial",
+              "failed"
+            ]
+          },
+          "translation": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "status",
+          "translation"
+        ]
+      }
+    }
+  },
+  "required": [
+    "blocks"
+  ]
+}

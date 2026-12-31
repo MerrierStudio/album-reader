@@ -1,0 +1,26 @@
+# Local SwiftPM and Xcode state
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+
+# Local builds, test output, and private samples
+dist/
+*.app/
+*.dSYM/
+*.xcresult/
+*.log
+.env
+.env.*
+local/
+samples/
+*.heic
+*.jpg
+*.jpeg
+*.mov
+*.mp4
+*.png
+!docs/setup.png
+!docs/reading.png
